@@ -1,0 +1,2 @@
+document.getElementById('year')?.append(document.createTextNode(new Date().getFullYear()));
+document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{const group=btn.closest('.filter-row');group.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const value=btn.dataset.filter;document.querySelectorAll('[data-category]').forEach(card=>{card.hidden=value!=='all'&&card.dataset.category!==value;});}));
