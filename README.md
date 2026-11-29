@@ -1,6 +1,6 @@
 # Orilonise Ridwanullahi — Personal Website
 
-A responsive static portfolio website with a dark purple / orange visual system.
+A responsive static portfolio website with a dark purple / orange visual system, full-screen portrait hero, animated name marquee, editorial welcome section, and scrolling tools marquee.
 
 ## Structure
 - `index.html` — homepage
@@ -23,4 +23,4 @@ This is a static site and can be deployed to Cloudflare Pages, Netlify, or GitHu
 5. Review all copy and project descriptions for accuracy.
 
 ## Portrait handling
-`assets/orilonise-portrait-original.png` is copied directly from the user-provided image. It is not retouched, recoloured, filtered, or otherwise edited. CSS only controls its display size and layout. The hero portrait has a curved top edge and a flat bottom edge.
+`assets/orilonise-portrait-original.png` is copied directly from the user-provided image. It is not retouched, recoloured, filtered, or otherwise edited. CSS only controls its display size, crop/position and layout. The homepage hero displays it as a full-screen background image.
